@@ -1,0 +1,1248 @@
+
+DRAEVX — COMPLETE NATIVE ANDROID MINECRAFT LAUNCHER
+MASTER DEVELOPMENT PROMPT
+VERSION 2.0
+
+PRODUCT: DRAEVX — NEURAL CORE
+PROJECT: BRAND-NEW ANDROID APPLICATION
+PLATFORM: ANDROID
+LANGUAGE: KOTLIN
+UI: JETPACK COMPOSE
+ORIENTATION: LANDSCAPE ONLY
+
+============================================================
+0. MOST IMPORTANT PROJECT INSTRUCTIONS
+============================================================
+
+Build DRAEVX as a completely NEW Android application from scratch.
+
+IMPORTANT:
+My previous React/Vite launcher has been deleted.
+
+There is NO existing launcher source code to migrate.
+
+Do not:
+- Use React.
+- Use Vite.
+- Use TypeScript.
+- Use React Native.
+- Use Flutter.
+- Use Capacitor.
+- Use WebView as the primary interface.
+- Assume any previous launcher source files exist.
+- Create a website instead of an Android application.
+
+Use:
+- Kotlin
+- Jetpack Compose
+- Android SDK
+- Gradle Kotlin DSL
+- AndroidX
+- Material 3 where appropriate
+- Room Database
+- DataStore
+- WorkManager
+- Android Keystore
+- JNI/NDK when required by the Minecraft engine.
+
+Create a complete native Android project with its own architecture, UI, database, services, download system, Minecraft engine integration and settings.
+
+Do not create only a UI prototype.
+
+Every major feature must perform its actual function.
+
+============================================================
+1. DRAEVX DESIGN AND IDENTITY
+============================================================
+
+Create a premium futuristic anime gaming launcher.
+
+Design:
+- Premium anime gaming aesthetic.
+- Deep charcoal and obsidian surfaces.
+- Violet and purple accents.
+- Neon highlights.
+- Glass-style cards.
+- Smooth transitions.
+- Modern typography.
+- Anime girls and boys.
+- Futuristic gaming elements.
+- Clean dashboard.
+- High-quality landscape layouts.
+
+Do not copy the exact UI, branding or proprietary artwork of other launchers.
+
+DRAEVX must have its own recognizable identity.
+
+============================================================
+2. LANDSCAPE ONLY — MANDATORY
+============================================================
+
+DRAEVX must ALWAYS operate in landscape orientation, similar to RX Launcher.
+
+Requirements:
+- Launch directly in landscape.
+- Never switch to portrait.
+- All screens must remain landscape.
+- Minecraft gameplay must remain landscape.
+- Settings, dialogs, galleries and editors must remain landscape.
+- Support 16:9, 16:10, 3:2 and wide tablet displays.
+- Use horizontal navigation/sidebar.
+- Support Android display cutouts and system bars.
+- Handle keyboard visibility properly.
+- Prevent accidental portrait rotation.
+- Design every screen specifically for landscape.
+
+Portrait mode is NOT supported.
+
+============================================================
+3. CUSTOM ANIME GUI STUDIO — FULLY EDITABLE
+============================================================
+
+THIS IS ONE OF THE MOST IMPORTANT FEATURES.
+
+Build a complete CUSTOM ANIME GUI STUDIO.
+
+The user must be able to customize the entire launcher interface without modifying source code.
+
+A. DASHBOARD EDITOR
+
+Allow:
+- Add widgets.
+- Remove widgets.
+- Hide/show widgets.
+- Drag and drop widgets.
+- Reorder dashboard sections.
+- Resize cards.
+- Move components.
+- Change card width and height.
+- Change spacing.
+- Change padding.
+- Change corner radius.
+- Change transparency.
+- Change borders.
+- Change backgrounds.
+- Change widget appearance.
+- Change supported text labels.
+- Save multiple layouts.
+- Duplicate layouts.
+- Reset layouts.
+- Import/export layouts.
+
+B. ANIME WALLPAPER CUSTOMIZATION
+
+Allow users to customize:
+
+- Main dashboard wallpaper.
+- Anime girl artwork.
+- Anime boy artwork.
+- Character panels.
+- Sidebar background.
+- Navigation background.
+- Card artwork.
+- Welcome screen.
+- Loading screen.
+- Profile artwork.
+- Custom section banners.
+
+For every artwork slot provide:
+- Browse downloaded images.
+- Search online images.
+- Preview.
+- Crop.
+- Fit.
+- Fill.
+- Scale.
+- Position.
+- Opacity.
+- Replace.
+- Remove.
+- Restore default.
+
+C. THEME EDITOR
+
+Allow editing:
+- Primary color.
+- Secondary color.
+- Accent color.
+- Background color.
+- Card color.
+- Text color.
+- Muted text color.
+- Button colors.
+- Border colors.
+- Transparency.
+- Font family.
+- Font size.
+- Font weight.
+- Corner radius.
+- Spacing.
+- Icon style.
+- Navigation appearance.
+
+Include presets:
+
+1. DRAEVX Violet
+2. Midnight Anime
+3. Sakura
+4. Cyberpunk
+5. Dark Fantasy
+6. Minimal Gaming
+7. Custom Theme
+
+Every preset must be editable.
+
+Allow users to duplicate and save custom themes.
+
+D. NAVIGATION EDITOR
+
+Allow:
+- Change sidebar position.
+- Change sidebar width.
+- Icon-only mode.
+- Icon + label mode.
+- Reorder navigation items.
+- Change supported icons.
+- Enable/disable optional sections.
+- Configure quick actions.
+
+Never allow essential security, account or settings access to disappear permanently.
+
+E. LIVE EDITOR
+
+Provide:
+- Live preview.
+- Apply.
+- Cancel.
+- Undo.
+- Redo.
+- Save.
+- Reset.
+- Multiple named profiles.
+- Import.
+- Export.
+
+Changes must persist after app restart.
+
+If a custom layout becomes invalid, restore a safe default layout.
+
+F. GUI EDITOR MENU
+
+Create a dedicated CUSTOMIZE DRAEVX screen.
+
+Sections:
+
+1. Dashboard Layout
+2. Wallpapers & Artwork
+3. Character Placement
+4. Colors & Themes
+5. Cards & Widgets
+6. Navigation
+7. Typography
+8. Effects & Animations
+9. Presets & Profiles
+10. Import / Export
+
+This must be a real editor, not a fake preview screen.
+
+============================================================
+4. REAL MINECRAFT JAVA EDITION ENGINE
+============================================================
+
+Implement genuine Minecraft Java Edition installation and execution.
+
+Investigate Android-compatible launcher engines, including PojavLauncher and other suitable open-source projects.
+
+Before integrating any project:
+- Check its license.
+- Check maintenance status.
+- Check Android compatibility.
+- Check CPU architecture.
+- Check renderer compatibility.
+- Check runtime requirements.
+
+Required features:
+
+- Minecraft version manifest.
+- Latest releases.
+- Snapshots.
+- Historical versions where compatible.
+- Version search.
+- Version installation.
+- Version removal.
+- Version repair.
+- Version duplication.
+- Version renaming.
+- Minecraft JAR downloads.
+- Libraries.
+- Assets.
+- Native libraries.
+- Version JSON.
+- Integrity verification.
+- Java runtime integration.
+- Game argument generation.
+- Actual game process execution.
+- Game logs.
+- Crash reports.
+- Exit-code handling.
+
+Do not create a fake Play button.
+
+The Play button must launch actual Minecraft Java Edition.
+
+Do not claim every Minecraft version works on every device.
+
+============================================================
+5. MICROSOFT ACCOUNT SYSTEM
+============================================================
+
+Implement legitimate Microsoft authentication.
+
+Features:
+- Microsoft sign-in.
+- Account selection.
+- Sign-out.
+- Session refresh.
+- Profile information.
+- Authentication error handling.
+- Expired token handling.
+
+Use official OAuth flows.
+
+Never bypass Minecraft ownership or authentication.
+
+Secure tokens using Android Keystore-backed protection where appropriate.
+
+Never hardcode private credentials in the APK.
+
+============================================================
+6. INSTANCE MANAGER
+============================================================
+
+Create independent Minecraft instances.
+
+Each instance must have its own:
+- Minecraft version.
+- Mod loader.
+- Java runtime.
+- RAM allocation.
+- JVM arguments.
+- Mods.
+- Resource packs.
+- Shader packs.
+- Configuration.
+- Logs.
+
+Features:
+- Create.
+- Rename.
+- Delete.
+- Clone.
+- Export.
+- Import.
+- Backup.
+- Restore.
+- Repair.
+- Change version.
+- Change loader.
+- Change Java runtime.
+- Manage RAM.
+- View storage usage.
+- View mod count.
+- View last played.
+
+Never silently delete worlds or personal files.
+
+============================================================
+7. MOD LOADERS AND MOD MANAGER
+============================================================
+
+Support where compatible:
+
+- Fabric.
+- Forge.
+- NeoForge.
+- Quilt.
+
+Mod manager:
+- Browse mods.
+- Install mods.
+- Remove mods.
+- Update mods.
+- Enable/disable mods.
+- Detect duplicate mods.
+- Detect missing dependencies.
+- Detect incompatible versions.
+- Display Minecraft compatibility.
+- Display loader compatibility.
+- Display mod information.
+- Backup before bulk changes.
+
+Keep mods isolated per instance.
+
+============================================================
+8. ONE-CLICK MODPACK INSTALLER
+============================================================
+
+Integrate authorized modpack providers.
+
+Investigate:
+- Modrinth.
+- CurseForge.
+- Other permitted providers.
+
+Features:
+- Search modpacks.
+- Browse categories.
+- Trending modpacks.
+- Popular modpacks.
+- Recently updated.
+- Screenshots.
+- Author information.
+- Minecraft version.
+- Mod loader.
+- Dependencies.
+- One-click installation.
+- Progress tracking.
+- File verification.
+- Update.
+- Repair.
+- Remove.
+- Clone.
+- Export.
+- Import.
+
+Create a separate Minecraft instance for every installed modpack.
+
+Respect provider APIs, access requirements and distribution licenses.
+
+============================================================
+9. PRE-INSTALLED DRAEVX FPS BOOST
+============================================================
+
+Create a dedicated feature:
+
+DRAEVX FPS BOOST
+
+This feature must be available immediately after installing DRAEVX.
+
+It must not require users to search for or manually install the launcher feature.
+
+IMPORTANT:
+Distinguish between:
+1. DRAEVX FPS BOOST launcher feature.
+2. Actual optimization mods.
+3. Graphics and JVM optimizations.
+
+A. ENABLE/DISABLE
+
+Provide:
+- Enable FPS Boost.
+- Disable FPS Boost.
+- Per-instance enable/disable.
+- Current status.
+- Applied optimizations.
+- Compatibility warnings.
+- Restore previous settings.
+
+B. PERFORMANCE PROFILES
+
+Include:
+
+1. Battery Saver
+2. Balanced
+3. Performance
+4. Extreme
+5. Custom
+
+C. OPTIMIZATION MODS
+
+Investigate compatible versions of:
+
+- Sodium.
+- Lithium.
+- FerriteCore.
+- ImmediatelyFast.
+- EntityCulling.
+- ModernFix.
+- Other legitimate optimization mods.
+
+Resolve versions according to:
+- Minecraft version.
+- Fabric/Forge/NeoForge/Quilt.
+- Mod dependencies.
+- Compatibility.
+- License.
+
+Never blindly install incompatible mods.
+
+D. GRAPHICS OPTIMIZATION
+
+Where supported:
+
+- Render distance.
+- Simulation distance.
+- Graphics quality.
+- Particles.
+- Clouds.
+- Entity distance.
+- Mipmap levels.
+- FPS cap.
+- VSync.
+- Resolution scaling.
+- RAM allocation.
+- JVM arguments.
+
+E. SAFE RESTORATION
+
+Before applying FPS Boost:
+- Save the previous configuration.
+- Show proposed changes.
+- Ask for confirmation.
+- Apply only compatible changes.
+- Allow restoration.
+
+Disabling FPS Boost must restore previous settings safely.
+
+Never delete user-installed mods.
+
+F. PERFORMANCE DISPLAY
+
+Show:
+- Active profile.
+- Applied optimizations.
+- Missing dependencies.
+- Restart requirement.
+- Compatibility status.
+- Restore option.
+
+Never promise a specific FPS increase.
+
+============================================================
+10. JAVA RUNTIME MANAGER
+============================================================
+
+Implement:
+- Runtime detection.
+- Java version detection.
+- CPU architecture detection.
+- Compatible Java downloads.
+- Runtime installation.
+- Runtime removal.
+- Runtime selection.
+- Per-instance Java selection.
+- Runtime verification.
+- Missing dependency detection.
+- JVM argument editor.
+- JVM argument validation.
+- RAM allocation settings.
+- Recommended memory settings.
+
+Use Android-compatible Java runtimes.
+
+Do not assume desktop Java works unchanged on Android.
+
+============================================================
+11. RENDERER AND VIDEO SETTINGS
+============================================================
+
+Investigate actual Android-compatible renderer options.
+
+Evaluate where appropriate:
+- GL4ES.
+- ANGLE.
+- Zink.
+- Vulkan-based renderers.
+
+Only display implemented and supported renderers.
+
+Settings:
+- Renderer.
+- Resolution scaling.
+- VSync.
+- FPS limit.
+- Fullscreen.
+- Aspect ratio.
+- Graphics quality.
+- Sustained performance mode.
+- Alternate surface rendering where supported.
+
+Resolution scaling options:
+
+25%
+40%
+50%
+60%
+70%
+80%
+90%
+100%
+
+All controls must connect to the actual Minecraft rendering engine.
+
+============================================================
+12. TOUCH CONTROL EDITOR
+============================================================
+
+Features:
+- Virtual keyboard.
+- Virtual mouse.
+- Touch buttons.
+- Multitouch.
+- Custom key bindings.
+- Controller support where compatible.
+- Mouse sensitivity.
+- Scroll sensitivity.
+- Gestures.
+
+Control editor:
+- Add buttons.
+- Delete buttons.
+- Move buttons.
+- Resize buttons.
+- Change opacity.
+- Change appearance.
+- Change key bindings.
+- Save layouts.
+- Live preview.
+- Restore defaults.
+
+Presets:
+- Pojav-style.
+- Minimal.
+- Compact.
+- Full Keyboard.
+- Custom.
+
+============================================================
+13. ONLINE ANIME IMAGE DISCOVERY AND DOWNLOADS
+============================================================
+
+MANDATORY RULE:
+
+Use real artwork and images downloaded from legitimate online sources.
+
+Do NOT:
+- Draw anime artwork yourself.
+- Generate AI anime artwork as replacement content.
+- Create fake image URLs.
+- Pretend downloads succeeded.
+- Scrape websites without authorization.
+
+Investigate:
+- AniList API.
+- Jikan API.
+- Unsplash API.
+- Authorized Pixiv integrations.
+- Creator-approved wallpaper repositories.
+- Licensed image providers.
+
+Verify image licensing and download permissions.
+
+Categories:
+- Anime Girls.
+- Anime Boys.
+- Fantasy.
+- Cyberpunk.
+- Cute Anime.
+- Dark Anime.
+- Warriors.
+- Japanese Streets.
+- Sakura.
+- Castles.
+- Night Sky.
+- Gaming Backgrounds.
+
+Features:
+- Online search.
+- Image gallery.
+- Category filters.
+- Preview.
+- Resolution.
+- Creator.
+- Source.
+- License.
+- Download.
+- Favorite.
+- Apply wallpaper.
+- Download history.
+- Offline access.
+
+Formats:
+- JPG.
+- JPEG.
+- PNG.
+- WebP.
+- GIF where supported.
+
+Generate thumbnails from downloaded original images.
+
+Store permitted downloads locally.
+
+FIRST-LAUNCH FEATURE:
+
+BUILD YOUR ANIME WORLD
+
+Let the user select desired artwork categories.
+
+Download a small starter collection only after approval.
+
+Allow skipping.
+
+Never download hundreds of files without permission.
+
+============================================================
+14. 3D ANIME CHARACTER LIBRARY
+============================================================
+
+Create an online 3D anime character library.
+
+Support:
+- Anime girls.
+- Anime boys.
+- GLB.
+- glTF.
+- VRM where supported.
+
+Investigate VRoid Hub and creator-approved model sources.
+
+Features:
+- Browse models.
+- Search models.
+- Preview.
+- Download.
+- Favorite.
+- Remove.
+- Creator information.
+- License information.
+- File size.
+- Compatibility information.
+- Apply character to dashboard.
+
+STATIC CHARACTER REQUIREMENT:
+
+Characters must remain completely still.
+
+No:
+- Walking.
+- Running.
+- Blinking.
+- Breathing.
+- Idle animation.
+- Hair movement.
+- Facial animation.
+- Talking.
+- Automatic rotation.
+
+Only user-controlled camera actions are allowed:
+
+- Rotate horizontally.
+- Adjust camera elevation.
+- Zoom.
+- Reset.
+- Front view.
+- Side view.
+- Back view.
+- Adjust lighting.
+- Change background.
+
+Disable animation playback.
+
+============================================================
+15. ANIME HOME / LIVING DESKTOP
+============================================================
+
+Build a customizable in-app anime home screen.
+
+Features:
+- Wallpapers.
+- Character panels.
+- Widgets.
+- Quick actions.
+- Custom layouts.
+- Themes.
+- Background effects.
+- Transitions.
+- Optional animated wallpapers.
+
+Pause expensive animations when:
+- App is in background.
+- Battery saver is enabled.
+- Device is overheating.
+- Performance is low.
+
+This is an in-app dashboard, not automatically an Android system launcher replacement.
+
+============================================================
+16. PERFORMANCE CENTER
+============================================================
+
+Display real available metrics:
+
+- RAM usage.
+- Allocated RAM.
+- CPU information where accessible.
+- FPS where measurable.
+- Thermal status where available.
+- Storage.
+- Download activity.
+- Active instance.
+- Renderer.
+- Java runtime.
+
+Include:
+- DRAEVX FPS BOOST.
+- Performance profiles.
+- RAM recommendations.
+- Renderer recommendations.
+- Resolution recommendations.
+- Compatible optimization mod suggestions.
+
+Never fabricate measurements.
+
+============================================================
+17. CENTRAL DOWNLOAD MANAGER
+============================================================
+
+Use one shared download system for:
+
+- Minecraft.
+- Java.
+- Mods.
+- Modpacks.
+- Wallpapers.
+- Anime artwork.
+- 3D models.
+
+Features:
+- Queue.
+- Multiple downloads.
+- Progress.
+- Speed where measurable.
+- Pause.
+- Resume.
+- Cancel.
+- Retry.
+- Priority.
+- Download history.
+- Integrity verification.
+- Storage checks.
+- Network failure handling.
+- Background execution.
+- Notifications where permitted.
+
+============================================================
+18. STORAGE MANAGER
+============================================================
+
+Display:
+- Minecraft installations.
+- Instances.
+- Worlds.
+- Modpacks.
+- Mods.
+- Resource packs.
+- Shaders.
+- Java.
+- Wallpapers.
+- 3D models.
+- Thumbnails.
+- Cache.
+- Temporary files.
+
+Features:
+- Clear cache.
+- Remove unused downloads.
+- Identify large files.
+- Backup.
+- Restore.
+- Import.
+- Export.
+
+Never delete personal data without confirmation.
+
+============================================================
+19. SETTINGS
+============================================================
+
+Create these settings categories:
+
+1. Video & Renderer
+2. Control Customization
+3. Java Tweaks
+4. Miscellaneous Settings
+5. Launcher Configurations
+6. Custom Anime GUI
+7. Mouse Cursor
+8. Experimental Features
+9. Performance Center
+10. Storage Manager
+11. Account Management
+12. Download Manager
+13. Security & Privacy
+14. Diagnostics
+15. About DRAEVX
+
+Launcher configurations:
+- Wallpaper.
+- Theme colors.
+- Fonts.
+- Character.
+- Character size.
+- Character position.
+- Animated wallpaper.
+- UI scaling.
+- Transparency.
+- Card style.
+- Navigation.
+- Dashboard layout.
+- Preview.
+- Save.
+- Reset.
+- Import.
+- Export.
+
+Landscape orientation must remain fixed.
+
+============================================================
+20. SECURITY AND PRIVACY
+============================================================
+
+- HTTPS networking.
+- Secure token storage.
+- Android Keystore.
+- No hardcoded private keys.
+- Validate downloads.
+- Prevent path traversal.
+- Safe archive extraction.
+- Minimal Android permissions.
+- No unauthorized data uploads.
+- User consent before exporting logs.
+- Privacy policy.
+- Crash diagnostics.
+- Low-memory handling.
+- Thermal handling.
+- Process restoration.
+- Safe configuration imports.
+
+============================================================
+21. API KEYS AND INTEGRATIONS
+============================================================
+
+I can provide API keys if required.
+
+Before requesting keys:
+
+1. Identify the provider.
+2. Explain why it is needed.
+3. Explain which feature uses it.
+4. State whether it is mandatory or optional.
+5. Provide the official registration page.
+6. Explain restrictions or approval requirements.
+
+Create a secure API configuration system.
+
+Never invent API keys.
+
+Never hardcode private secrets into the APK or public source code.
+
+============================================================
+22. OFFLINE MODE
+============================================================
+
+Offline features:
+- Dashboard.
+- Saved GUI layouts.
+- Themes.
+- Installed instances.
+- Local Minecraft files.
+- Downloaded wallpapers.
+- Downloaded 3D models.
+- Local settings.
+- Logs.
+- Storage management.
+
+Network-dependent features must display clear offline messages.
+
+============================================================
+23. NATIVE PROJECT ARCHITECTURE
+============================================================
+
+Suggested structure:
+
+android/
+  app/
+  core/
+    common/
+    network/
+    database/
+    storage/
+    downloads/
+    security/
+    logging/
+    ui/
+
+  features/
+    dashboard/
+    navigation/
+    minecraft/
+    versions/
+    instances/
+    modpacks/
+    mods/
+    anime/
+    characters/
+    wallpapers/
+    themes/
+    customgui/
+    controls/
+    settings/
+    performance/
+    diagnostics/
+    accounts/
+
+  engine/
+    minecraft/
+    java/
+    renderer/
+    input/
+
+  integrations/
+    microsoft/
+    modrinth/
+    curseforge/
+    anilist/
+    jikan/
+    vroid/
+
+  tests/
+  docs/
+
+Adjust the architecture according to real implementation requirements.
+
+Avoid circular dependencies and duplicate services.
+
+Create documentation:
+
+PROJECT_STRUCTURE.md
+MODULE_INDEX.md
+FEATURE_OWNERSHIP.md
+DEPENDENCY_MAP.md
+BUILD_INSTRUCTIONS.md
+TESTING_GUIDE.md
+API_INTEGRATIONS.md
+LICENSES_AND_ATTRIBUTION.md
+CHANGELOG.md
+ROADMAP.md
+
+============================================================
+24. DEVELOPMENT MILESTONES
+============================================================
+
+Do not attempt to implement the entire application in one untested operation.
+
+MILESTONE 1:
+- Inspect development environment.
+- Create native Android project.
+- Configure Gradle.
+- Configure Kotlin.
+- Configure Compose.
+- Set landscape orientation.
+- Build initial APK.
+
+MILESTONE 2:
+- Dashboard.
+- Navigation.
+- Themes.
+- Settings.
+- Local persistence.
+
+MILESTONE 3:
+- Custom Anime GUI Studio.
+- Drag and drop.
+- Resize.
+- Widget management.
+- Artwork editor.
+- Theme editor.
+- Live preview.
+- Undo/redo.
+- Save/load profiles.
+- Import/export.
+
+MILESTONE 4:
+- Minecraft engine integration.
+- Version manager.
+- Download manager.
+- Java runtime manager.
+- Real Minecraft installation and launch.
+
+MILESTONE 5:
+- Renderer.
+- Touch controls.
+- Video settings.
+- Performance monitoring.
+
+MILESTONE 6:
+- Instances.
+- Mod loaders.
+- Mod manager.
+- Modpack installer.
+
+MILESTONE 7:
+- DRAEVX FPS BOOST.
+- Enable/disable.
+- Per-instance profiles.
+- Compatible optimization mods.
+- Restore previous configuration.
+- Real-game testing.
+
+MILESTONE 8:
+- Online anime gallery.
+- API integrations.
+- Real image downloads.
+- Offline storage.
+- Wallpaper editor.
+
+MILESTONE 9:
+- 3D model library.
+- Downloads.
+- Static character viewer.
+- Dashboard integration.
+
+MILESTONE 10:
+- Storage manager.
+- Security.
+- Privacy.
+- Diagnostics.
+- Offline support.
+
+MILESTONE 11:
+- Real-device testing.
+- Performance optimization.
+- Bug fixes.
+- Release APK.
+- Signed release.
+
+After EVERY milestone:
+- Build the application.
+- Run tests.
+- Fix failures.
+- Test on an actual device where applicable.
+- Update documentation.
+- Report completion and remaining issues.
+
+Never proceed while major regressions remain unresolved.
+
+============================================================
+25. FINAL TESTING REQUIREMENTS
+============================================================
+
+Verify:
+
+[ ] Native Android application.
+[ ] No WebView primary UI.
+[ ] Landscape-only orientation.
+[ ] Custom Anime GUI works.
+[ ] Widgets can be moved and resized.
+[ ] Themes can be edited.
+[ ] Multiple layouts can be saved.
+[ ] GUI changes persist after restart.
+[ ] Real online images can be discovered.
+[ ] Permitted images can be downloaded.
+[ ] Downloaded images work offline.
+[ ] 3D models can be downloaded where supported.
+[ ] Static 3D viewer works.
+[ ] No automatic character animation.
+[ ] Minecraft versions can be installed.
+[ ] Real Minecraft Java execution works.
+[ ] Java runtime manager works.
+[ ] Microsoft authentication works.
+[ ] Instance manager works.
+[ ] Mod manager works.
+[ ] Mod loaders work where compatible.
+[ ] Modpack installer works.
+[ ] DRAEVX FPS BOOST is pre-installed.
+[ ] FPS BOOST can be enabled.
+[ ] FPS BOOST can be disabled.
+[ ] Previous settings can be restored.
+[ ] Renderer settings affect the real engine.
+[ ] Touch controls work.
+[ ] Download manager works.
+[ ] Storage manager works.
+[ ] Offline functionality works.
+[ ] Security and privacy checks pass.
+[ ] APK installs on a real Android device.
+
+Record actual test results.
+
+Do not mark features complete simply because their screens exist.
+
+============================================================
+26. FINAL DELIVERABLES
+============================================================
+
+Provide:
+
+1. Complete Android source project.
+2. Debug APK.
+3. Signed release APK.
+4. AAB if requested.
+5. App icon.
+6. DRAEVX branding.
+7. Build instructions.
+8. Installation instructions.
+9. API setup instructions.
+10. License and attribution records.
+11. Testing report.
+12. Compatibility information.
+
+Never claim a successful build without a successful build result.
+
+Never claim Minecraft compatibility without testing the relevant configuration.
+
+============================================================
+FINAL PRODUCT VISION
+============================================================
+
+DRAEVX must be a complete independent Android gaming platform.
+
+It must combine:
+
+- Real Minecraft Java Edition launcher.
+- Version management.
+- Instance management.
+- Mod loaders.
+- Mod manager.
+- One-click modpack installation.
+- Pre-installed DRAEVX FPS BOOST.
+- Enable/disable FPS optimization.
+- Java runtime management.
+- Renderer management.
+- Touch controls.
+- Fully editable anime GUI.
+- Custom dashboard editor.
+- Custom themes.
+- Online anime artwork discovery.
+- Real image downloads.
+- Offline artwork library.
+- Downloadable 3D anime characters.
+- Static interactive 3D viewer.
+- Performance center.
+- Storage manager.
+- Security and privacy.
+- Diagnostics.
+
+The user must be able to customize the complete launcher appearance without modifying source code.
+
+Anime artwork must come from legitimate online sources, not self-drawn or AI-generated replacement images.
+
+Never sacrifice functionality for appearance.
+
+Never sacrifice user data.
+
+Never fake a working feature.
+
+DRAEVX — YOUR MINECRAFT.
+YOUR NEURAL CORE.
+
+First create the native Android foundation and build a working APK. Then implement the features milestone by milestone. Do not generate the entire application in one pass.

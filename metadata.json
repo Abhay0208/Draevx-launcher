@@ -1,0 +1,7 @@
+{
+  "name": "DRAEVX Minecraft Launcher",
+  "description": "Premium anime-themed landscape Android launcher for Minecraft Java Edition with cinematic anime startup, Modrinth Mod Hub, real performance center, and full Anime GUI Studio.",
+  "author": "Abhay Kumar"
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
